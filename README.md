@@ -2,12 +2,11 @@
 
 Anilist tracker browser extension
 
-Browser extension that should track the Anime and episode youre watching on the compatible websites (check down below for the list)
+Browser extension that tracks the Anime and episode you're currently watching on the compatible websites (check down below for the list)
 
-Should work on Chrome, Edge, Brave, Opera
+Works on Chrome, Edge, Brave, Opera
 
 List of compatible websites:
-- Anikototv (tested)
 - Netflix 
 - Crunchyroll
 
