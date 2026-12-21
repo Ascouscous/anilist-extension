@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "AniList browser extension",
+  "version": "1.0",
+  "permissions": ["storage", "identity"],
+  "host_permissions": [
+    "https://graphql.anilist.co/*",
+    "https://*.crunchyroll.com/*",
+    "https://*.netflix.com/*",
+    "https://*.anikototv.bz/*",
+    "https://*.megaplay.buzz/*"
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA3Nu4X0V/o+h3WL/vv2HM5EcXdm/v3n0KUfY0S75Dp2JNmkTkUWFpv+clnN2unc5EkOdHPiQYFa2eBhHdYjZuSlZDscFBvockbbUNj41ss9S86UgV5c3aI8ufXrKtUpiJlet9xnfKUwiH3Q+/UsfsdCLB35xC5e/PlfelW3ryiFTQ2iv+B0t2WjsgOTdsTPCtQQdjFjb+mt8ErBTJFuB6ZxYDq1TUJjbZl/L3aRfn6AgeLK+YHDzLwGxRDViJtZYf1RAfaWgfoNAQ7sIMJspLRngjhbOdFRy/UuM13Bd/he0gOEIYvYXPrbmniavKSlVBEDqidWdG20BRyiLO1YYtGwIDAQAB",  
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.crunchyroll.com/watch/*"],
+      "js": ["content/croll.js"]
+    },
+    {
+      "matches": ["https://*.netflix.com/watch/*"],
+      "js": ["content/nflix.js"]
+    },
+    {
+      "matches": ["https://*.anikototv.bz/watch/*"],
+      "js": ["content/anikototv.js"]
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/iframe-player.js"],
+      "all_frames": true
+    }
+  ]
+}
