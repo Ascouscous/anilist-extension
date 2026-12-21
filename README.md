@@ -11,3 +11,12 @@ List of compatible websites:
 - Crunchyroll
 
 This is just a little project I started because I was bored there most likely is a lot of bugs so pls let me know if theres stuff to fix
+
+
+How to setup:
+
+- Download the latest release (zip)
+- Unzip the release
+- In your browser go into extensions and activate developer mode
+- Click on load unpacked and then select the unzipped folder
+- Now (should) it work!!!
