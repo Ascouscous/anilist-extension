@@ -20,4 +20,4 @@ How to setup:
 - Unzip the release
 - In your browser go into extensions and activate developer mode
 - Click on load unpacked and then select the unzipped folder
-- Now (should) it work!!!
+- Now it (should) work!!!
